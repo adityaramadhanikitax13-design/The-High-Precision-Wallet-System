@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "High-Precision Wallet System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Deposit",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"user123\",\n  \"amount\": \"100000.5000\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/wallet/deposit",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["wallet", "deposit"]
+        }
+      }
+    },
+    {
+      "name": "Transfer",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"from_user_id\": \"user123\",\n  \"to_user_id\": \"user456\",\n  \"amount\": \"50000.2500\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/wallet/transfer",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["wallet", "transfer"]
+        }
+      }
+    },
+    {
+      "name": "Get Balance & History",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/wallet/balance/user123",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["wallet", "balance", "user123"]
+        }
+      }
+    }
+  ]
+}

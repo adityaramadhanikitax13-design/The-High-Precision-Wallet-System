@@ -1,0 +1,22 @@
+{
+  "name": "high-precision-wallet",
+  "version": "1.0.0",
+  "description": "High-precision wallet system with race condition handling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "decimal.js-light": "^2.5.1",
+    "express": "^4.22.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
